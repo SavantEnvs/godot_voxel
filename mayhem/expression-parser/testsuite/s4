@@ -1,0 +1,1 @@
+lerp(x, y, fract(z*0.5)) - max(abs(x), min(y, wrap(z, 3)))

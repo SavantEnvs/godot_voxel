@@ -1,0 +1,1 @@
+stepify(floor(x/2.5), 0.25)^-1

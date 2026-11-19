@@ -1,0 +1,12 @@
+project: savantenvs/godot_voxel
+target: expression-parser
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/expression-parser/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_expression_parser
+    libfuzzer: true
+    timeout: 5
+    dictionary: /mayhem/mayhem/expression-parser/expression-parser.dict
